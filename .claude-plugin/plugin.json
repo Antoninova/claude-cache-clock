@@ -1,0 +1,8 @@
+{
+  "name": "cache-clock",
+  "version": "0.1.0",
+  "description": "Timer della cache del prompt sopra la chat, con un tasto per tenerla attiva mentre sei via e la stima di quanto risparmi.",
+  "types": "./types/index.d.ts",
+  "license": "MIT",
+  "author": { "name": "Antoninova" }
+}

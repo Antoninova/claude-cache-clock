@@ -1,0 +1,5 @@
+{
+  "name": "claude-cache-clock",
+  "owner": { "name": "Antoninova" },
+  "plugins": [{ "name": "cache-clock", "source": "./" }]
+}
